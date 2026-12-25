@@ -1,9 +1,17 @@
 # Pocket Galaxy
 
-Private Android release distribution for the project owner.
+![Pocket Galaxy logo](https://brucepocketgalaxy-eng.github.io/pocket-galaxy-logo.jpg)
 
-Download the signed APK from Releases and install on an ARM64 Android device. No game ROMs, BIOS files, firmware, saves or signing keys are included. Select your own legally obtained games.
+**Pocket Galaxy v1.0.0 is released!** A free all-in-one Android emulator for compatible Game Boy, Game Boy Color, Game Boy Advance, Nintendo DS and Nintendo 3DS games.
 
-Optional Google Drive saves use your own Google account and restricted file access. Devices without Google Play services can use local saves and verified archives. Owner acceptance testing only; public distribution and corresponding-source licensing requirements are separate.
+- [Official website](https://brucepocketgalaxy-eng.github.io/)
+- [Download Pocket-Galaxy.apk](https://github.com/brucepocketgalaxy-eng/Pocket-Galaxy/releases/download/v1.0.0/Pocket-Galaxy.apk)
+- [Release notes, corresponding source and license notices](https://github.com/brucepocketgalaxy-eng/Pocket-Galaxy/releases/tag/v1.0.0)
 
-The updater checks version, package, certificate and SHA-256. An authenticated browser is needed for downloads while the repository is private.
+Android 8 or newer and a 64-bit ARM device are required. Select a folder containing your own legally obtained uncompressed games (.gb, .gbc, .gba, .nds or .3ds). The app automatically detects games and selects their cores. This release uses local saves; Google Drive synchronization is planned for a future update. No games, firmware, BIOS, keys or user saves are distributed.
+
+Pocket Galaxy includes Index, compatible GBA Link, adaptive layouts, game-only screenshots and recordings, verified local save archives and signed updates. Compatibility varies by device and game.
+
+[Privacy policy](https://brucepocketgalaxy-eng.github.io/privacy.html) · [Terms and licensing](https://brucepocketgalaxy-eng.github.io/terms.html)
+
+Support and optional donations: brucepocketgalaxy@gmail.com. Pocket Galaxy is independent and not affiliated with Nintendo or The Pokémon Company. The app is supplied as-is; keep independent save backups. Applicable source licenses and third-party notices are attached to the release.
